@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flappy Bird</title>
+<script src="script.js" type="text/javascript" defer></script>
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+    html, body {
+        margin: 0;
+        height: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: rgb(0, 0, 0);
+        overflow: hidden;
+    }
+    img {
+        position: absolute;
+        height: 15rem;
+        width: auto;
+        margin-bottom: 25rem;
+        display: flex;
+    }
+    #text {
+        font-family: "Press Start 2P", system-ui;
+        position: absolute;
+        text-align: center;
+        width: 580px;
+        color: white;
+        font-size: 1.8rem;
+        margin: 250px 0 0 0;
+        display: flex;
+    }
+    #gameOverText {
+        font-family: "Press Start 2P", system-ui;
+        position: absolute;
+        text-align: center;
+        color: white;
+        font-size: 3rem;
+        margin: 0 0 200px 0;
+        display: none;
+    }
+    #text2 {
+        font-family: "Press Start 2P", system-ui;
+        position: absolute;
+        text-align: center;
+        width: 580px;
+        color: white;
+        font-size: 1.8rem;
+        margin: 250px 0 0 0;
+        display: none;
+    }
+    #score {
+        font-family: "Press Start 2P", system-ui;
+        position: absolute;
+        color: white;
+        font-size: 4rem;
+        margin: 0 0 800px 0;
+        display: none;
+    }
+    #Highscore1 {
+        font-family: "Press Start 2P", system-ui;
+        position: absolute;
+        color: white;
+        font-size: 2rem;
+        margin: 0 0 700px 0;
+        display: none;
+    }
+    #scoreGameOver1 {
+        font-family: "Press Start 2P", system-ui;
+        position: absolute;
+        color: white;
+        font-size: 2rem;
+        margin: 0 0 800px 0;
+        display: none;
+    }
+    canvas {
+        width: 600px;
+        height: 900px;
+        display: block;
+        background: rgb(51, 128, 150);
+        border-radius: 20px;
+    }
+
+    #debugPanel {
+        position: absolute;
+        margin-right: 900px;
+        width: 220px;
+        padding: 15px;
+        background: #161616;
+        color: #00ff88;
+        font-family: monospace;
+        font-size: 20px;
+        border-radius: 20px;
+        display: none;
+    }
+
+    #debugPanel h3 {
+        margin-top: 0;
+        color: #fff;
+    }
+</style>
+</head>
+<body>
+    <img id="image" src="titleImage.png">
+    <h1 id="text">Drücke Leertaste oder Pfeil nach oben um zu Springen.</h1>
+    <h1 id="gameOverText">Game Over</h1>
+    <h1 id="text2">Drücke G um nochmal zu spielen.</h1>
+    <h1 id="score">0</h1>
+    <h1 id="scoreGameOver1">Score: <span id="scoreGameOver">0</span></h1>
+    <h1 id="Highscore1">Highscore: <span id="Highscore">0</span></h1>
+    <canvas id="canvas"></canvas>
+
+    <div id="debugPanel">
+    <h3>DEBUG</h3>
+    <div>Player X: <span id="debugPlayerX"></span></div>
+    <div>Player Y: <span id="debugPlayerY"></span></div>
+    <div>VelocityY: <span id="debugVelocity"></span></div>
+    <div>Pipe1 X: <span id="debugPipe1X"></span></div>
+    <div>Pipe2 X: <span id="debugPipe2X"></span></div>
+    <div>Score: <span id="debugScore"></span></div>
+    <div>Highscore: <span id="debugHighscore"></span></div>
+    <div>Gamespeed: <span id="debugGamespeed"></span></div>
+    <div>FPS: <span id="debugFPS"></span></div>
+</div>
+</body>
+</html>
